@@ -55,5 +55,5 @@ It can predict flood risks, analyze weather data, validate forecasts with histor
    cd FloodForecastingChatbot
    pip install -r requirements.txt
    ollama pull gemma2:2b
-   streamlit run app.py
+   streamlit run realbot.py
 
